@@ -1,0 +1,12 @@
+# PlatformIO
+.pio/
+
+# WiFi 凭据（从 secrets.h.example 复制）
+src/secrets.h
+
+# 生成的产物（可重新生成，但保留源脚本）
+tools/font_preview.png
+
+# Python
+__pycache__/
+*.pyc
