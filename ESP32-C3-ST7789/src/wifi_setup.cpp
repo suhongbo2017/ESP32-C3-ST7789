@@ -35,7 +35,7 @@
 // 改用 DNS 通配 + captive-portal 探测端点（见 handleGenerate204 等），
 // 让手机认为这个网络“正常”，从而稳定保持连接。
 #define AP_USE_PASSWORD 0
-#define AP_PASSWORD     "***REMOVED***"   // 仅在 AP_USE_PASSWORD=1 时生效
+#define AP_PASSWORD     "CHANGE_ME_AP_PASSWORD"   // 仅在 AP_USE_PASSWORD=1 时生效，请改为随机强密码
 
 static Preferences prefs;
 static WebServer   server(80);
